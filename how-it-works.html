@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>How It Works — AI Smart Curveilance</title>
+  <link rel="stylesheet" href="how-it-works.css">
+  <meta name="color-scheme" content="light dark">
+</head>
+
+<body>
+  <nav>
+    <ul>
+      <li>
+        <a href="./index.html">Home</a>
+      </li>
+      <li>
+        <a href="./features.html">Features</a>
+      </li>
+      <li>
+        <a href="./about.html">About</a>
+      </li>
+      <li>
+        <a href="./how-it-works.html">How It Works</a>
+      </li>
+      <li>
+        <a href="./contact.html">Contact</a>
+      </li>
+    </ul>
+    <div class="hamburger">
+      <span class="line"></span>
+      <span class="line"></span>
+      <span class="line"></span>
+    </div>
+  </nav>
+
+  <div class="menubar">
+    <ul>
+      <li>
+        <a href="./index.html">Home</a>
+      </li>
+      <li>
+        <a href="./features.html">Features</a>
+      </li>
+      <li>
+        <a href="./about.html">About</a>
+      </li>
+      <li>
+        <a href="./how-it-works.html">How It Works</a>
+      </li>
+      <li>
+        <a href="./contact.html">Contact</a>
+      </li>
+        <li>
+          <a href="./login.html" class="logout-btn">Logout</a>
+        </li>
+        <li>
+          <button id="sidebar-toggle" class="sidebar-toggle" title="Open sidebar">👤</button>
+        </li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1>How It Works</h1>
+      <p class="hero-subtitle">Simple integration, powerful results. Deploy AI-powered surveillance in minutes, not months.</p>
+    </div>
+  </section>
+
+  <!-- Four Step Process -->
+  <section class="steps-section">
+    <div class="section-header">
+      <h2>Four Steps to Intelligent Surveillance</h2>
+      <p>From deployment to actionable insights in a streamlined workflow</p>
+    </div>
+
+    <div class="steps-container">
+      <div class="step-card">
+        <div class="step-number">01</div>
+        <div class="step-icon">📦</div>
+        <h3>Deploy</h3>
+        <p>Install Curveilance on your edge device or connect your existing IP cameras to the platform. Works with RTSP streams and major camera manufacturers.</p>
+        <ul class="step-features">
+          <li>1-minute edge device setup</li>
+          <li>Direct camera integration</li>
+          <li>No complex configuration</li>
+          <li>Automatic model detection</li>
+        </ul>
+      </div>
+
+      <div class="step-arrow">→</div>
+
+      <div class="step-card">
+        <div class="step-number">02</div>
+        <div class="step-icon">🔍</div>
+        <h3>Detect</h3>
+        <p>AI models process video streams in real-time on the edge device. Detection happens locally with sub-100ms latency for instant response.</p>
+        <ul class="step-features">
+          <li>Real-time object detection</li>
+          <li>Person & vehicle tracking</li>
+          <li>Anomaly identification</li>
+          <li>Local inference (no cloud needed)</li>
+        </ul>
+      </div>
+
+      <div class="step-arrow">→</div>
+
+      <div class="step-card">
+        <div class="step-number">03</div>
+        <div class="step-icon">🚨</div>
+        <h3>Alert</h3>
+        <p>Receive instant notifications for critical events and anomalies. Alerts are delivered via SMS, email, Slack, webhooks, and the mobile app.</p>
+        <ul class="step-features">
+          <li>Multi-channel notifications</li>
+          <li>Configurable alert rules</li>
+          <li>Alert deduplication</li>
+          <li>Custom escalation rules</li>
+        </ul>
+      </div>
+
+      <div class="step-arrow">→</div>
+
+      <div class="step-card">
+        <div class="step-number">04</div>
+        <div class="step-icon">📊</div>
+        <h3>Analyze</h3>
+        <p>Access cloud dashboards for historical trends and actionable intelligence. View aggregated insights without raw video storage.</p>
+        <ul class="step-features">
+          <li>Real-time dashboards</li>
+          <li>Historical trend analysis</li>
+          <li>Custom report generation</li>
+          <li>Multi-site analytics</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architecture Section -->
+  <section class="architecture-section">
+    <div class="section-header">
+      <h2>System Architecture</h2>
+      <p>Edge-first design with optional cloud integration</p>
+    </div>
+
+    <div class="architecture-content">
+      <div class="architecture-visual">
+        <div class="architecture-box edge">
+          <h4>📱 Edge Layer</h4>
+          <p>Local Processing</p>
+          <ul>
+            <li>Video input</li>
+            <li>AI inference</li>
+            <li>Event detection</li>
+            <li>Selective recording</li>
+          </ul>
+        </div>
+
+        <div class="architecture-arrow">↔</div>
+
+        <div class="architecture-box cloud">
+          <h4>☁️ Cloud Layer</h4>
+          <p>Analytics & Storage</p>
+          <ul>
+            <li>Event metadata</li>
+            <li>Dashboards</li>
+            <li>Historical data</li>
+            <li>Integration APIs</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="architecture-benefits">
+        <h3>Why Edge-First?</h3>
+        <div class="benefits-list">
+          <div class="benefit">
+            <div class="benefit-icon">⚡</div>
+            <div class="benefit-text">
+              <h4>Ultra-Low Latency</h4>
+              <p>Sub-100ms detection for real-time response without relying on cloud connectivity</p>
+            </div>
+          </div>
+
+          <div class="benefit">
+            <div class="benefit-icon">🔒</div>
+            <div class="benefit-text">
+              <h4>Privacy Protected</h4>
+              <p>Raw video never leaves the edge device; only anonymized events go to cloud</p>
+            </div>
+          </div>
+
+          <div class="benefit">
+            <div class="benefit-icon">💾</div>
+            <div class="benefit-text">
+              <h4>Bandwidth Efficient</h4>
+              <p>70% reduction in data transfer by processing locally and sending only metadata</p>
+            </div>
+          </div>
+
+          <div class="benefit">
+            <div class="benefit-icon">🌐</div>
+            <div class="benefit-text">
+              <h4>Offline Capable</h4>
+              <p>Edge devices continue operating and recording even without cloud connectivity</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Setup Workflow -->
+  <section class="setup-section">
+    <div class="section-header">
+      <h2>Setup Workflow</h2>
+      <p>Get up and running in minutes</p>
+    </div>
+
+    <div class="workflow-grid">
+      <div class="workflow-card">
+        <div class="workflow-num">1</div>
+        <h4>Create Account</h4>
+        <p>Sign up for free and verify your email. Choose your deployment type (cloud, on-premise, or hybrid).</p>
+      </div>
+
+      <div class="workflow-card">
+        <div class="workflow-num">2</div>
+        <h4>Download Edge App</h4>
+        <p>Download the lightweight edge application for your device (Linux, macOS, or Windows). Minimal resource footprint (<500MB).</p>
+      </div>
+
+      <div class="workflow-card">
+        <div class="workflow-num">3</div>
+        <h4>Configure Cameras</h4>
+        <p>Add your cameras via IP address or RTSP streams. Supports ONVIF standard cameras and major manufacturers (Hikvision, Dahua, Uniview, etc.).</p>
+      </div>
+
+      <div class="workflow-card">
+        <div class="workflow-num">4</div>
+        <h4>Define Rules</h4>
+        <p>Set detection rules via the dashboard (person detection, intrusion zones, activity patterns). No coding required.</p>
+      </div>
+
+      <div class="workflow-card">
+        <div class="workflow-num">5</div>
+        <h4>Enable Notifications</h4>
+        <p>Configure alert channels (SMS, email, Slack, webhooks). Set up escalation and notification rules.</p>
+      </div>
+
+      <div class="workflow-card">
+        <div class="workflow-num">6</div>
+        <h4>Start Monitoring</h4>
+        <p>View live feeds, access dashboards, and begin receiving alerts. Start analyzing real-time and historical data.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Data Flow Section -->
+  <section class="dataflow-section">
+    <div class="section-header">
+      <h2>Data Flow</h2>
+      <p>How Curveilance handles video and metadata</p>
+    </div>
+
+    <div class="dataflow-container">
+      <div class="dataflow-item">
+        <div class="dataflow-icon">🎥</div>
+        <h4>Raw Video</h4>
+        <p>Video stream is captured from cameras or devices</p>
+      </div>
+
+      <div class="dataflow-arrow">→</div>
+
+      <div class="dataflow-item">
+        <div class="dataflow-icon">🧠</div>
+        <h4>Edge Processing</h4>
+        <p>AI models analyze video locally in real-time</p>
+      </div>
+
+      <div class="dataflow-arrow">→</div>
+
+      <div class="dataflow-item">
+        <div class="dataflow-icon">📝</div>
+        <h4>Event Metadata</h4>
+        <p>Only detected events (with timestamp, type, confidence) are extracted</p>
+      </div>
+
+      <div class="dataflow-arrow">→</div>
+
+      <div class="dataflow-item">
+        <div class="dataflow-icon">☁️</div>
+        <h4>Cloud Storage</h4>
+        <p>Metadata is sent to cloud for analytics and dashboards</p>
+      </div>
+
+      <div class="dataflow-arrow">→</div>
+
+      <div class="dataflow-item">
+        <div class="dataflow-icon">📊</div>
+        <h4>Insights</h4>
+        <p>Trends, reports, and visualizations available in real-time</p>
+      </div>
+    </div>
+
+    <div class="dataflow-note">
+      <strong>Privacy Note:</strong> Raw video is never stored in the cloud. Only anonymized event metadata (timestamp, object type, location, confidence score) is transmitted and archived.
+    </div>
+  </section>
+
+  <!-- Common Use Cases -->
+  <section class="usecases-section">
+    <div class="section-header">
+      <h2>Common Deployment Scenarios</h2>
+      <p>How different organizations use Curveilance</p>
+    </div>
+
+    <div class="usecases-grid">
+      <div class="usecase-card">
+        <h3>🏫 Campus Safety</h3>
+        <p><strong>Scenario:</strong> University monitors perimeter and entry points</p>
+        <ul>
+          <li>Intrusion detection at gates and fences</li>
+          <li>Loitering alerts in restricted areas</li>
+          <li>Emergency response coordination</li>
+          <li>Incident review and investigation</li>
+        </ul>
+      </div>
+
+      <div class="usecase-card">
+        <h3>🏪 Retail Analytics</h3>
+        <p><strong>Scenario:</strong> Store chains track foot traffic and behavior</p>
+        <ul>
+          <li>Real-time customer counting</li>
+          <li>Queue management alerts</li>
+          <li>Shoplifting prevention</li>
+          <li>Staff presence and activity tracking</li>
+        </ul>
+      </div>
+
+      <div class="usecase-card">
+        <h3>🏥 Healthcare Facilities</h3>
+        <p><strong>Scenario:</strong> Hospital monitors patient areas and restricted zones</p>
+        <ul>
+          <li>Fall detection in patient rooms</li>
+          <li>Unauthorized access alerts</li>
+          <li>Patient privacy protection (anonymization)</li>
+          <li>Staff safety monitoring</li>
+        </ul>
+      </div>
+
+      <div class="usecase-card">
+        <h3>🔧 Industrial Sites</h3>
+        <p><strong>Scenario:</strong> Factory monitors equipment and safety compliance</p>
+        <ul>
+          <li>PPE detection (hard hats, vests)</li>
+          <li>Equipment monitoring</li>
+          <li>Hazardous zone intrusion alerts</li>
+          <li>Safety compliance reporting</li>
+        </ul>
+      </div>
+
+      <div class="usecase-card">
+        <h3>🏢 Office Buildings</h3>
+        <p><strong>Scenario:</strong> Corporate offices manage access and security</p>
+        <ul>
+          <li>Entrance/exit monitoring</li>
+          <li>Visitor management</li>
+          <li>Out-of-hours alerts</li>
+          <li>Facility usage analytics</li>
+        </ul>
+      </div>
+
+      <div class="usecase-card">
+        <h3>🚗 Parking & Lots</h3>
+        <p><strong>Scenario:</strong> Parking facilities optimize operations and security</p>
+        <ul>
+          <li>Real-time availability tracking</li>
+          <li>Unauthorized vehicle detection</li>
+          <li>Lot occupancy analytics</li>
+          <li>Incident analysis and review</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Integration Section -->
+  <section class="integration-section">
+    <div class="section-header">
+      <h2>Integration & Extensibility</h2>
+      <p>Connect Curveilance with your existing infrastructure</p>
+    </div>
+
+    <div class="integration-grid">
+      <div class="integration-item">
+        <h4>📡 Camera Integration</h4>
+        <p>Works with any IP camera manufacturer via RTSP, HTTP streams, or ONVIF protocol. Direct integration with major brands.</p>
+      </div>
+
+      <div class="integration-item">
+        <h4>🔗 REST API</h4>
+        <p>Full-featured REST API for custom integrations, event webhooks, and third-party system connectivity.</p>
+      </div>
+
+      <div class="integration-item">
+        <h4>💬 Slack & Teams</h4>
+        <p>Send alerts directly to Slack or Microsoft Teams channels for team visibility and collaboration.</p>
+      </div>
+
+      <div class="integration-item">
+        <h4>📧 Email & SMS</h4>
+        <p>Multi-channel notifications via email and SMS for critical events and emergencies.</p>
+      </div>
+
+      <div class="integration-item">
+        <h4>🔐 SIEM Integration</h4>
+        <p>Send security events to your SIEM platform (Splunk, ELK, etc.) for centralized threat management.</p>
+      </div>
+
+      <div class="integration-item">
+        <h4>📱 Mobile Apps</h4>
+        <p>Native iOS and Android apps for live monitoring, alerts, and on-the-go incident investigation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <h2>Ready to Deploy Intelligent Surveillance?</h2>
+    <p>Get started free today and deploy Curveilance in minutes</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="./features.html">Features</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./how-it-works.html">How It Works</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Security</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 AI Smart Curveilance. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Hamburger menu functionality
+    const hamburger = document.querySelector('.hamburger');
+    const menubar = document.querySelector('.menubar');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('hamburger-active');
+      menubar.classList.toggle('active');
+    });
+
+    const menuLinks = menubar.querySelectorAll('a');
+    menuLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('hamburger-active');
+        menubar.classList.remove('active');
+      });
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

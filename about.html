@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About — AI Smart Curveilance System</title>
+  <link rel="stylesheet" href="about.css">
+  <meta name="color-scheme" content="light dark">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li>
+        <a href="./index.html">Home</a>
+      </li>
+      <li>
+        <a href="./features.html">Features</a>
+      </li>
+      <li>
+        <a href="./about.html">About</a>
+      </li>
+      <li>
+        <a href="./how-it-works.html">How It Works</a>
+      </li>
+      <li>
+        <a href="./contact.html">Contact</a>
+      </li>
+              <li>
+          <a href="./login.html" class="logout-btn">Logout</a>
+        </li>
+        <li>
+          <button id="sidebar-toggle" class="sidebar-toggle" title="Open sidebar">👤</button>
+        </li>
+    </ul>
+    <div class="hamburger">
+      <span class="line"></span>
+      <span class="line"></span>
+      <span class="line"></span>
+    </div>
+  </nav>
+  <div class="menubar">
+    <ul>
+      <li>
+        <a href="./hero.html">Home</a>
+      </li>
+      <li>
+        <a href="./features.html">Features</a>
+      </li>
+      <li>
+        <a href="./about.html">About</a>
+      </li>
+      <li>
+        <a href="./how-it-works.html">How It Works</a>
+      </li>
+      <li>
+        <a href="./contact.html">Contact</a>
+      </li>
+    </ul>
+  </div>
+  <main class="wrap">
+    <header class="hero">
+      <div class="avatar" aria-hidden="true">CV</div>
+      <div class="intro">
+        <h1>AI Smart Curveilance</h1>
+        <p class="lead">Real-time computer vision • Privacy-first • Edge-enabled</p>
+        <p>Curveilance is an AI-powered smart surveillance system that delivers low-latency, accurate detection and actionable alerts while preserving privacy. It combines state-of-the-art computer vision models, on-device inference, and secure cloud analytics to monitor environments, detect anomalies, and provide insights for safety and operations.</p>
+        <p class="actions">
+          <a class="btn" href="mailto:contact@curveilance.example">Request Demo</a>
+          <a class="btn ghost" href="./hero.html">Back to Home</a>
+        </p>
+      </div>
+    </header>
+
+    <!-- Primary info grid -->
+    <section class="grid">
+      <article class="card">
+        <h2>Overview</h2>
+        <p>Curveilance fuses lightweight, optimized neural networks with edge compute to perform people counting, object detection, loitering and intrusion detection, and crowd analytics in real time. The system minimizes bandwidth by sending only metadata and on-demand video clips to the cloud.</p>
+      </article>
+
+      <article class="card">
+        <h2>Core Capabilities</h2>
+        <ul class="skills">
+          <li>Computer Vision: detection, tracking, re-identification</li>
+          <li>Edge AI: on-device inference & accelerated pipelines</li>
+          <li>Analytics: real-time alerts, dashboards, historical trends</li>
+          <li>Privacy-First: anonymization, selective recording, secure storage</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Performance</h2>
+        <p>Optimized inference pipelines achieve sub-100ms detection on supported hardware and conserve energy through dynamic sampling.</p>
+      </article>
+
+      <article class="card">
+        <h2>Integrations</h2>
+        <p>Connectors for SIEM, incident management, building management systems, and REST APIs enable easy integration into workflows.</p>
+      </article>
+
+      <article class="card">
+        <h2>Deployments</h2>
+        <ul>
+          <li><a href="#use-cases">Campus Safety</a> — zone monitoring and lost-item detection</li>
+          <li><a href="#use-cases">Retail Analytics</a> — footfall, dwell time, and queue management</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Roadmap</h2>
+        <p>Planned enhancements include multi-camera analytics, improved re-identification, and federated learning for private model updates.</p>
+      </article>
+    </section>
+
+    <!-- Extended content sections -->
+    <section id="features" class="features">
+      <h2 class="section-title">Features</h2>
+      <div class="features-grid">
+        <div class="feature card">
+          <h3>Real-time Detection</h3>
+          <p>Low-latency inference with prioritized alerts for critical events.</p>
+        </div>
+        <div class="feature card">
+          <h3>Privacy Controls</h3>
+          <p>On-device anonymization and selective recording preserve user privacy.</p>
+        </div>
+        <div class="feature card">
+          <h3>Scalable Analytics</h3>
+          <p>Cloud dashboards and APIs to explore trends and integrate with systems.</p>
+        </div>
+        <div class="feature card">
+          <h3>Edge-first</h3>
+          <p>Runs efficiently on low-power hardware with periodic sync to cloud.</p>
+        </div>
+        <div class="feature card">
+          <h3>Low Bandwidth</h3>
+          <p>Sends compact metadata by default and uploads video only on demand.</p>
+        </div>
+        <div class="feature card">
+          <h3>Custom Rules</h3>
+          <p>Configure alert thresholds, zones, and exception conditions via UI or API.</p>
+        </div>
+        <div class="feature card">
+          <h3>Secure By Design</h3>
+          <p>End-to-end encryption and role-based access controls protect data.</p>
+        </div>
+        <div class="feature card">
+          <h3>Lightweight Models</h3>
+          <p>Compressed models deliver high accuracy with low compute requirements.</p>
+      </div>
+    </section>
+
+    <section id="how" class="how">
+      <h2 class="section-title">How it works</h2>
+      <ol class="steps">
+        <li><strong>Capture:</strong> Streams are ingested at the edge.</li>
+        <li><strong>Process:</strong> Optimized models run locally for fast detection.</li>
+        <li><strong>Protect:</strong> Sensitive pixels are anonymized before upload.</li>
+        <li><strong>Analyze:</strong> Selective clips and metadata are sent for aggregation.</li>
+      </ol>
+    </section>
+
+    <section id="use-cases" class="usecases">
+      <h2 class="section-title">Use cases</h2>
+      <div class="use-grid">
+        <article class="card">
+          <h3>Campus Safety</h3>
+          <p>Perimeter monitoring, intrusion alerts, and lost-item search.</p>
+        </article>
+        <article class="card">
+          <h3>Retail & Venues</h3>
+          <p>Footfall analysis, queue length detection, and layout optimization.</p>
+        </article>
+        <article class="card">
+          <h3>Smart Cities</h3>
+          <p>Traffic flow monitoring, incident detection, and public-space analytics.</p>
+        </article>
+        <article class="card">
+          <h3>Logistics</h3>
+          <p>Dock monitoring, asset tracking, and anomaly alerts for warehouses.</p>
+        </article>
+        <article class="card">
+          <h3>Healthcare</h3>
+          <p>Patient flow analysis, fall detection, and privacy-preserving monitoring.</p>
+      </div>
+    </section>
+
+    <section id="team" class="team">
+      <h2 class="section-title">Team</h2>
+      <div class="team-grid">
+        <div class="member card"><div class="member-avatar">SK</div><p class="member-name">Sachin Kushwaha</p></div>
+        <div class="member card"><div class="member-avatar">RT</div><p class="member-name">Rohan Tiwari</p></div>
+        <div class="member card"><div class="member-avatar">AY</div><p class="member-name">Aman Yati</p></div>
+        <div class="member card"><div class="member-avatar">RJ</div><p class="member-name">Ritvija Jain</p></div>
+        <div class="member card"><div class="member-avatar">RK</div><p class="member-name">Ronak Kumar</p></div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2 class="section-title">FAQ</h2>
+      <div class="card">
+        <h4>Is video stored in the cloud?</h4>
+        <p>Only anonymized or user-approved clips are uploaded; metadata is the default payload.</p>
+        <h4>What hardware is supported?</h4>
+        <p>We target ARM-based edge devices and x86 gateways with optional GPU acceleration.</p>
+        <h4>How is privacy handled?</h4>
+        <p>Faces and identifying pixels can be blurred at the edge; retention is configurable per site.</p>
+        <h4>Can I self-host?</h4>
+        <p>Yes — we support on-prem deployments and hybrid cloud options for sensitive sites.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact card">
+      <h2>Contact</h2>
+      <p>Interested in a demo or pilot? Email <a href="mailto:contact@curveilance.example">contact@curveilance.example</a> or use the demo link above.</p>
+    </section>
+
+    <section class="cta-section">
+      <h2>Ready to Get Started?</h2>
+      <p>Join hundreds of organizations already transforming their surveillance with AI Smart Curveilance.</p>
+      <div class="cta-action-buttons">
+        <a href="./login.html" class="cta-btn cta-btn-primary">Sign In</a>
+        <a href="./login.html" class="cta-btn cta-btn-secondary">Sign Up</a>
+      </div>
+    </section>
+
+    <footer class="page-foot">
+      <p>Find me on <a href="#">GitHub</a> · <a href="#">LinkedIn</a></p>
+    </footer>
+  </main>
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const menubar = document.querySelector('.menubar');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('hamburger-active');
+      menubar.classList.toggle('active');
+    });
+
+    const menuLinks = menubar.querySelectorAll('a');
+    menuLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('hamburger-active');
+        menubar.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
